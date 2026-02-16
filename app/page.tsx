@@ -98,6 +98,26 @@ const episodes: Episode[] = [
       "Inspira\u010Dn\u00ED p\u0159\u00EDklady lid\u00ED, kte\u0159\u00ED za\u010Dali " + CZ_OPEN + "pozd\u011B" + CZ_CLOSE + " a dnes jsou na tom l\u00E9pe",
     ],
   },
+  {
+    emoji: "\u{1F50B}",
+    title: "AI a produktivita " + DASH + " Jak d\u011Blat v\u00EDc bez vyho\u0159en\u00ED",
+    hook: "AI m\u016F\u017Ee b\u00FDt n\u00E1stroj pro klid, ne pro chaos. Filip uk\u00E1\u017Ee, jak si d\u00EDky AI vy\u0159\u00EDdit pr\u00E1ci efektivn\u011Bji a z\u00EDskat \u010Das zp\u011Bt.",
+    bullets: [
+      "3 workflow uk\u00E1zky: psan\u00ED, hled\u00E1n\u00ED informac\u00ED, rozhodov\u00E1n\u00ED",
+      "Jak delegovat rutinu na AI a soust\u0159edit se na to, co v\u00E1s bav\u00ED",
+      "Pro\u010D " + CZ_OPEN + "v\u00EDc AI" + CZ_CLOSE + " neznamen\u00E1 " + CZ_OPEN + "v\u00EDc pr\u00E1ce" + CZ_CLOSE + " " + DASH + " ale naopak",
+    ],
+  },
+  {
+    emoji: "\u26A0\uFE0F",
+    title: "Kde si lid\u00E9 s AI nejv\u00EDc \u0161kod\u00ED " + DASH + " A jak se tomu vyhnout",
+    hook: "Slep\u00E9 kop\u00EDrov\u00E1n\u00ED, halucinace, \u00FAnik dat. Filip pop\u00ED\u0161e nejv\u011Bt\u0161\u00ED pasti a d\u00E1 jednoduch\u00E1 pravidla pro bezpe\u010Dn\u00E9 pou\u017E\u00EDv\u00E1n\u00ED.",
+    bullets: [
+      "5 nej\u010Dast\u011Bj\u0161\u00EDch chyb, kter\u00E9 d\u011Blaj\u00ED i zku\u0161en\u00ED u\u017Eivatel\u00E9",
+      "Jednoduch\u00FD checklist: jak bezpe\u010Dn\u011B sd\u00EDlet data s AI",
+      "Kdy AI (ne)v\u011B\u0159it " + DASH + " a jak si odpov\u011B\u010F ov\u011B\u0159it",
+    ],
+  },
 ];
 
 const soundbites = [
@@ -119,6 +139,8 @@ const facts: FactItem[] = [
   { icon: "\u{1F30D}", label: "Mezin\u00E1rodn\u00ED vyd\u00E1n\u00ED", value: "Ji\u017En\u00ED Korea, Indie, Bulharsko a dal\u0161\u00ED" },
   { icon: "\u{1F465}", label: "Dosah", value: "Des\u00EDtky tis\u00EDc pro\u0161kolen\u00FDch lid\u00ED ro\u010Dn\u011B" },
   { icon: "\u{1F3A4}", label: "P\u0159edn\u00E1\u0161ky", value: "Sr\u00ED Lanka, Austr\u00E1lie, Amerika\u2026" },
+  { icon: "\u{1F680}", label: "Projekty", value: "Digiskills \u00B7 Aibility \u00B7 nowork.ai" },
+  { icon: "\u{1F4DA}", label: "Druh\u00E1 kniha", value: "HOT: Jak usp\u011Bt v digit\u00E1ln\u00EDm sv\u011Bt\u011B" },
 ];
 
 interface WhyItem {
@@ -143,6 +165,16 @@ const whyFilip: WhyItem[] = [
     title: "Glob\u00E1ln\u00ED perspektiva",
     desc: "V\u00ED, co se d\u011Bje v AI po cel\u00E9m sv\u011Bt\u011B " + DASH + " a jak na tom jsme v \u010Cesku.",
   },
+  {
+    icon: "\u{1F381}",
+    title: "Konkr\u00E9tn\u00ED hodnota pro poslucha\u010De",
+    desc: "Dod\u00E1 checklisty a n\u00E1vody, co si poslucha\u010D nastav\u00ED za 60\u00A0minut, 7\u00A0dn\u00ED i 30\u00A0dn\u00ED.",
+  },
+  {
+    icon: "\u{1F3AC}",
+    title: "Klipy pro va\u0161e soci\u00E1ln\u00ED s\u00EDt\u011B",
+    desc: "Nab\u00EDdne 3 kr\u00E1tk\u00E9 klipy (30" + DASH + "45 s) p\u0159\u00EDmo ze z\u00E1znamu pro promo na soci\u00E1ln\u00EDch s\u00EDt\u00EDch.",
+  },
 ];
 
 const reactiveTopics: string[] = [
@@ -157,6 +189,8 @@ const practicalInfo: string[][] = [
   ["Form\u00E1t", "Osobn\u011B i online (Zoom, Google Meet, Riverside\u2026)"],
   ["Jazyk", "\u010Cesky i anglicky"],
   ["P\u0159\u00EDprava", "Sta\u010D\u00ED t\u00E9ma a p\u00E1r ot\u00E1zek p\u0159edem " + DASH + " Filip je zvykl\u00FD na \u017Eiv\u00E9 rozhovory"],
+  ["Klipy pro promo", "Dod\u00E1 3 kr\u00E1tk\u00E9 klipy (30\u201345 s) p\u0159\u00EDmo ze z\u00E1znamu pro va\u0161e soci\u00E1ln\u00ED s\u00EDt\u011B"],
+  ["Materi\u00E1ly pro poslucha\u010De", "Checklisty a n\u00E1vody " + DASH + " co si nastavit za 60 min / 7 dn\u00ED / 30 dn\u00ED"],
 ];
 
 /* ------------------------------------------------------------------ */
@@ -239,7 +273,7 @@ export default function Home() {
 
       {/* FACTS */}
       <section className="py-16 md:py-20">
-        <div className="mx-auto grid max-w-3xl gap-4 px-6 sm:grid-cols-2">
+        <div className="mx-auto grid max-w-3xl gap-4 px-6 sm:grid-cols-2 lg:grid-cols-3">
           {facts.map((f) => (
             <div
               key={f.label}
@@ -269,10 +303,18 @@ export default function Home() {
             <p>
               {"Filip D\u0159\u00EDmalka napsal knihu "}
               <strong className="text-foreground">{"Budoucnost nepr\u00E1ce"}</strong>
-              {", kter\u00E1 se stala nejprod\u00E1van\u011Bj\u0161\u00ED \u010Deskou knihou o\u00A0um\u011Bl\u00E9 inteligenci (p\u0159es 25\u00A0000 prodan\u00FDch v\u00FDtisk\u016F). Kniha vych\u00E1z\u00ED po cel\u00E9m sv\u011Bt\u011B \u2014\u00A0v\u00A0Ji\u017En\u00ED Koreji, Indii, Bulharsku a dal\u0161\u00EDch zem\u00EDch."}
+              {", kter\u00E1 se stala nejprod\u00E1van\u011Bj\u0161\u00ED \u010Deskou knihou o\u00A0um\u011Bl\u00E9 inteligenci (p\u0159es 25\u00A0000 prodan\u00FDch v\u00FDtisk\u016F). Kniha vych\u00E1z\u00ED po cel\u00E9m sv\u011Bt\u011B \u2014\u00A0v\u00A0Ji\u017En\u00ED Koreji, Indii, Bulharsku a dal\u0161\u00EDch zem\u00EDch. Je tak\u00E9 autorem knihy "}
+              <strong className="text-foreground">{"HOT: Jak usp\u011Bt v\u00A0digit\u00E1ln\u00EDm sv\u011Bt\u011B"}</strong>
+              {"."}
             </p>
             <p>
-              {"Ka\u017Ed\u00FD den pom\u00E1h\u00E1 firm\u00E1m i\u00A0jednotlivc\u016Fm pochopit, jak um\u011Bl\u00E1 inteligence m\u011Bn\u00ED sv\u011Bt pr\u00E1ce \u2014\u00A0a co s\u00A0t\u00EDm m\u016F\u017Eeme d\u011Blat. Nen\u00ED to teoretik \u2014\u00A0jeho firmami ka\u017Edoro\u010Dn\u011B projdou "}
+              {"Stoj\u00ED za projekty "}
+              <strong className="text-foreground">{"Digiskills"}</strong>
+              {", "}
+              <strong className="text-foreground">{"Aibility"}</strong>
+              {" a\u00A0"}
+              <strong className="text-foreground">{"nowork.ai"}</strong>
+              {" \u2014\u00A0ka\u017Ed\u00FD den pom\u00E1h\u00E1 firm\u00E1m i\u00A0jednotlivc\u016Fm pochopit, jak um\u011Bl\u00E1 inteligence m\u011Bn\u00ED sv\u011Bt pr\u00E1ce a\u00A0co s\u00A0t\u00EDm m\u016F\u017Eeme d\u011Blat. Nen\u00ED to teoretik \u2014\u00A0jeho firmami ka\u017Edoro\u010Dn\u011B projdou "}
               <strong className="text-foreground">
                 {"des\u00EDtky tis\u00EDc lid\u00ED"}
               </strong>
@@ -296,7 +338,7 @@ export default function Home() {
           <h2 className="text-2xl font-bold md:text-3xl">
             {"\u{1F3AF} Pro\u010D je Filip skv\u011Bl\u00FD host?"}
           </h2>
-          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {whyFilip.map((item) => (
               <div
                 key={item.title}
@@ -324,7 +366,7 @@ export default function Home() {
             {"\u{1F3AC} N\u00E1m\u011Bty na epizody"}
           </h2>
           <p className="mt-3 text-muted">
-            {"T\u00E9mata, kter\u00E1 zaujmou i\u00A0poslucha\u010De, kte\u0159\u00ED o\u00A0AI skoro nesly\u0161eli. Klikn\u011Bte pro detail."}
+            {"T\u00E9mata, kter\u00E1 zaujmou i\u00A0poslucha\u010De, kte\u0159\u00ED o\u00A0AI skoro nesly\u0161eli. Ka\u017Ed\u00FD n\u00E1m\u011Bt je postaven\u00FD tak, aby si poslucha\u010D odnesl konkr\u00E9tn\u00ED hodnotu \u2014\u00A0v\u011Bci, kter\u00E9 m\u016F\u017Ee vyu\u017E\u00EDt hned. Klikn\u011Bte pro detail."}
           </p>
           <div className="mt-8 grid gap-4">
             {episodes.map((ep) => (
@@ -440,7 +482,7 @@ export default function Home() {
               {"Bio ke zkop\u00EDrov\u00E1n\u00ED"}
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-              {"Filip D\u0159\u00EDmalka je expert na AI, autor bestselleru Budoucnost nepr\u00E1ce (25\u00A0000+ prodan\u00FDch v\u00FDtisk\u016F, vyd\u00E1no v\u00A0n\u011Bkolika zem\u00EDch) a\u00A0zakladatel firem Digiskills a\u00A0Aibility. Pom\u00E1h\u00E1 firm\u00E1m i\u00A0jednotlivc\u016Fm pochopit, jak AI m\u011Bn\u00ED sv\u011Bt pr\u00E1ce."}
+              {"Filip D\u0159\u00EDmalka je expert na AI, autor bestselleru Budoucnost nepr\u00E1ce (25\u00A0000+ prodan\u00FDch v\u00FDtisk\u016F, vyd\u00E1no v\u00A0n\u011Bkolika zem\u00EDch) a\u00A0knihy HOT: Jak usp\u011Bt v\u00A0digit\u00E1ln\u00EDm sv\u011Bt\u011B. Zakladatel projekt\u016F Digiskills, Aibility a\u00A0nowork.ai. Pom\u00E1h\u00E1 firm\u00E1m i\u00A0jednotlivc\u016Fm pochopit, jak AI m\u011Bn\u00ED sv\u011Bt pr\u00E1ce."}
             </p>
           </div>
         </div>
