@@ -121,7 +121,6 @@ const episodes: Episode[] = [
 ];
 
 const soundbites = [
-  "AI v\u00E1s nenahrad\u00ED. Ale \u010Dlov\u011Bk, kter\u00FD um\u00ED pracovat s AI, ano.",
   "M\u011Bli bychom se p\u0159ipravovat na sv\u011Bt bez program\u00E1tor\u016F, ve kter\u00E9m budou program\u00E1tory \u00FApln\u011B v\u0161ichni.",
   "Objel jsem cel\u00FD sv\u011Bt a v\u0161ude \u0159e\u0161\u00ED to sam\u00E9. To znamen\u00E1 jednu v\u011Bc: jsme v\u0161ichni na stejn\u00E9 startovn\u00ED \u010D\u00E1\u0159e.",
   "Nejd\u016Fle\u017Eit\u011Bj\u0161\u00ED dovednost budoucnosti nen\u00ED programov\u00E1n\u00ED. Je to zv\u011Bdavost.",
@@ -171,9 +170,9 @@ const whyFilip: WhyItem[] = [
     desc: "Dod\u00E1 checklisty a n\u00E1vody, co si poslucha\u010D nastav\u00ED za 60\u00A0minut, 7\u00A0dn\u00ED i 30\u00A0dn\u00ED.",
   },
   {
-    icon: "\u{1F3AC}",
-    title: "Klipy pro va\u0161e soci\u00E1ln\u00ED s\u00EDt\u011B",
-    desc: "Nab\u00EDdne 3 kr\u00E1tk\u00E9 klipy (30" + DASH + "45 s) p\u0159\u00EDmo ze z\u00E1znamu pro promo na soci\u00E1ln\u00EDch s\u00EDt\u00EDch.",
+    icon: "\u{1F91D}",
+    title: "Recipro\u010Dn\u00ED vizibilita",
+    desc: "Filip aktivn\u011B sd\u00EDl\u00ED epizody na sv\u00FDch kan\u00E1lech " + DASH + " des\u00EDtky tis\u00EDc sleduj\u00EDc\u00EDch na LinkedIn a soci\u00E1ln\u00EDch s\u00EDt\u00EDch.",
   },
 ];
 
@@ -189,7 +188,7 @@ const practicalInfo: string[][] = [
   ["Form\u00E1t", "Osobn\u011B i online (Zoom, Google Meet, Riverside\u2026)"],
   ["Jazyk", "\u010Cesky i anglicky"],
   ["P\u0159\u00EDprava", "Sta\u010D\u00ED t\u00E9ma a p\u00E1r ot\u00E1zek p\u0159edem " + DASH + " Filip je zvykl\u00FD na \u017Eiv\u00E9 rozhovory"],
-  ["Klipy pro promo", "Dod\u00E1 3 kr\u00E1tk\u00E9 klipy (30\u201345 s) p\u0159\u00EDmo ze z\u00E1znamu pro va\u0161e soci\u00E1ln\u00ED s\u00EDt\u011B"],
+  ["Recipro\u010Dn\u00ED promo", "Filip sd\u00EDl\u00ED epizodu na sv\u00FDch kan\u00E1lech (LinkedIn, soci\u00E1ln\u00ED s\u00EDt\u011B " + DASH + " des\u00EDtky tis\u00EDc sleduj\u00EDc\u00EDch)"],
   ["Materi\u00E1ly pro poslucha\u010De", "Checklisty a n\u00E1vody " + DASH + " co si nastavit za 60 min / 7 dn\u00ED / 30 dn\u00ED"],
 ];
 
@@ -445,6 +444,17 @@ export default function Home() {
                   className="font-medium text-accent hover:underline"
                 >
                   {"\u{1F517} LinkedIn \u2192"}
+                </a>
+              </p>
+              <p>
+                {"Pr\u016Fzkum AImpact pro WIRED.cz: jak AI ti\u0161e rozd\u011Bluje \u010Desk\u00FD pracovn\u00ED trh na dva paraleln\u00ED sv\u011Bty. "}
+                <a
+                  href="https://www.wired.cz/clanky/paralelni-svety-jak-ai-tise-rozdeluje-cesky-pracovni-trh"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-accent hover:underline"
+                >
+                  {"\u{1F517} WIRED.cz \u2192"}
                 </a>
               </p>
             </div>
